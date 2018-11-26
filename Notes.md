@@ -1,4 +1,4 @@
-	yum install java-1.8*
+<p>yum install java-1.8*
 
 #export JAVA_HOME=/usr/lib/jvm/
 ################# PATH for Java and Maven ###################
@@ -118,7 +118,7 @@ sudo yum install -y http://mirror.centos.org/centos/7/extras/x86_64/Packages/con
 
 yum install docker-ce -y
 
-
+</p>
 
 
 
